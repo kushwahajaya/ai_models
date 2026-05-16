@@ -1,0 +1,40 @@
+{
+  "build": "py312h9606935_1",
+  "build_number": 1,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "blas 1.0 mkl",
+    "mkl >=2025.0.0,<2026.0a0",
+    "mkl-service >=2.3.0,<3.0a0",
+    "mkl_fft",
+    "mkl_random",
+    "numpy-base 2.4.4 py312h89dd80d_1",
+    "python >=3.12,<3.13.0a0",
+    "ucrt >=10.0.20348.0",
+    "vc >=14.3,<15",
+    "vc14_runtime >=14.44.35208"
+  ],
+  "extracted_package_dir": "C:\\Users\\office\\anaconda3\\pkgs\\numpy-2.4.4-py312h9606935_1",
+  "files": [],
+  "fn": "numpy-2.4.4-py312h9606935_1.conda",
+  "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+  "link": {
+    "source": "C:\\Users\\office\\anaconda3\\pkgs\\numpy-2.4.4-py312h9606935_1",
+    "type": 1
+  },
+  "md5": "c0ee7cf20587bf119cc1b46e922ae57d",
+  "name": "numpy",
+  "package_tarball_full_path": "C:\\Users\\office\\anaconda3\\pkgs\\numpy-2.4.4-py312h9606935_1.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "8706d41953803093314b56cf760ef6ac9c2c8def9f2718fd700cdf3d1c4ca5be",
+  "size": 19883,
+  "subdir": "win-64",
+  "timestamp": 1776189200000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/numpy-2.4.4-py312h9606935_1.conda",
+  "version": "2.4.4"
+}
