@@ -2,6 +2,7 @@ ipykernel
 pandas
 streamlit
 joblib
+scikit-learn
 numpy
 matplotlib
 seaborn
